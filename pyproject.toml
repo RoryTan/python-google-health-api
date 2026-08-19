@@ -10,7 +10,7 @@ license-files = ["LICENSE"]
 description = "An asynchronous, type-safe Python client library for the Google Health API."
 readme = "README.md"
 authors = [{ name = "Allen Porter", email = "allen.porter@gmail.com" }]
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 classifiers = []
 dependencies = ["aiohttp>=3.7.3", "mashumaro>=3.12"]
 
